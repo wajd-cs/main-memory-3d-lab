@@ -1,4 +1,4 @@
-# Main Memory 3D Lab — OS Chapter 9 (CS3608, Assignment 2)
+# Main Memory 3D Lab 
 
 An interactive 3D simulation of **Chapter 9: Main Memory**. Rotate the model with the mouse or a finger, zoom with the wheel or a pinch, click any part to read what it is (taken from the chapter slides), and run each process step by step.
 
